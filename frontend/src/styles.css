@@ -1,0 +1,41 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, Arial, sans-serif; color: #263248; background: #fff; }
+.login-page { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; }
+.login-art { display: grid; place-items: center; background: #fafbfc; }
+.illustration { width: min(520px, 85%); }
+.login-panel { display: grid; place-items: center; padding: 48px; }
+.login-form { width: min(390px, 100%); display: grid; gap: 12px; }
+.login-form h1 { margin: 0 0 24px; font-size: 32px; }
+.login-form label { color: #596174; font-size: 14px; }
+.login-form input { width: 100%; height: 48px; border: 1px solid #dfe3ea; border-radius: 9px; padding: 0 14px; font-size: 16px; }
+.password-field { display: grid; grid-template-columns: 1fr auto; }
+.password-field input { border-radius: 9px 0 0 9px; }
+.password-field button { border: 1px solid #dfe3ea; border-left: 0; background: #fff; border-radius: 0 9px 9px 0; padding: 0 12px; color: #596174; cursor: pointer; }
+.submit { height: 48px; border: 0; border-radius: 9px; background: #efb777; color: #fff; font-weight: 700; margin-top: 28px; cursor: pointer; }
+.submit:disabled { opacity: .65; }
+.error { color: #b42318; font-size: 14px; }
+.protected { max-width: 720px; margin: 80px auto; padding: 24px; }
+.protected button { margin-right: 8px; padding: 10px 14px; }
+.app-shell { min-height: 100vh; display: grid; grid-template-columns: 220px 1fr; }
+.app-shell aside { background: #263248; color: white; padding: 24px 16px; display: flex; flex-direction: column; gap: 8px; }
+.app-shell aside h2 { font-size: 18px; }
+.app-shell aside button { border: 0; background: transparent; color: white; text-align: left; padding: 10px; cursor: pointer; }
+.content { padding: 32px; min-width: 0; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 16px; }
+.cards article, .list-card { border: 1px solid #e3e6ed; border-radius: 12px; padding: 16px; }
+.list-card { margin-bottom: 10px; }
+.list-card button { border: 0; background: transparent; cursor: pointer; font-size: 16px; }
+.submission { display: grid; gap: 14px; max-width: 560px; }
+.submission label { display: grid; gap: 6px; }
+.submission input { border: 1px solid #dfe3ea; border-radius: 8px; padding: 10px; }
+.submission button { padding: 10px; }
+.state { color: #697386; }
+@media (max-width: 760px) {
+  .login-page { grid-template-columns: 1fr; }
+  .login-art { min-height: 220px; }
+  .illustration { max-height: 210px; }
+  .login-panel { padding: 32px 24px; }
+  .app-shell { grid-template-columns: 1fr; }
+  .app-shell aside { flex-direction: row; align-items: center; }
+  .content { padding: 20px; }
+}
