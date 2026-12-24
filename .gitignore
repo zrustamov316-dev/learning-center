@@ -16,4 +16,5 @@ backend/.pytest_cache/
 *.sqlite3
 *.db
 *.tsbuildinfo
+screens/
 

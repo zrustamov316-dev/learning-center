@@ -267,8 +267,6 @@ backend/
    - Docker/compose, .env.example, deploy yo'riqnomasi qo'shildi; haqiqiy serverga joylashuvdan oldin foydalanuvchi tasdig'i talab qilinadi.
    - Deploy'da demo akkaunt seed qilinmaydi.
    - Render Blueprint (`render.yaml`) va deployment yo'riqnomasi tayyorlandi; haqiqiy deploy faqat foydalanuvchi tasdig'idan keyin bajariladi.
-   - Settings API/UI backend bilan bog‘landi; Telegram vazifaga 3 soat qolgan, yangi baho va to‘lov eslatmalari talabalarining Telegram akkauntlariga bog‘landi.
-   - Loading, empty va error holatlari qo‘shimcha darslar, bildirishnomalar va sozlamalar uchun tekshirildi.
 
 Har bosqichda migratsiya/API yoki UI zarur bo'lsa to'liq, ishlaydigan kod; testlar; loading/empty/error holatlar; bosqichdan keyin qisqa verification checklist. Uzoq/yirik bosqichlar boshqa bosqichlarga bo'linadi.
 
